@@ -1,0 +1,14 @@
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+Model & Condition & Params & Val acc & Test acc & NLL & Conf. & Conf. right & Conf. wrong & ECE \\
+\midrule
+MLP & clean & 856{,}074 & 55.8 & 54.8 & 1.4 & 68.1 & 76.3 & 58.1 & 13.3 \\
+MLP & pixel-perm. & 856{,}074 & 55.9 & 54.6 & 1.3 & 61.6 & 70.1 & 51.2 & 7.0 \\
+MLP & blocks 8px & 856{,}074 & 32.7 & 32.2 & 2.0 & 42.5 & 48.0 & 39.9 & 10.4 \\
+CNN & clean & 849{,}210 & 87.2 & 86.5 & 0.6 & 95.1 & 97.3 & 81.1 & 8.7 \\
+CNN & pixel-perm. & 849{,}210 & 51.0 & 50.1 & 2.8 & 84.7 & 90.1 & 79.3 & 34.6 \\
+CNN & blocks 16px & 849{,}210 & 78.7 & 77.3 & 1.2 & 92.8 & 95.9 & 82.5 & 15.5 \\
+CNN & blocks 8px & 849{,}210 & 66.5 & 66.5 & 1.7 & 89.0 & 93.5 & 80.0 & 22.5 \\
+CNN & blocks 4px & 849{,}210 & 57.5 & 56.4 & 2.3 & 86.3 & 91.3 & 79.7 & 29.9 \\
+\bottomrule
+\end{tabular}
